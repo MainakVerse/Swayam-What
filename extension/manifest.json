@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Swayamkriya Bridge",
+  "version": "1.2",
+  "description": "Polls local server and executes commands on WhatsApp Web",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "scripting",
+    "notifications",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "https://web.whatsapp.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Swayamkriya Bridge"
+  }
+}
